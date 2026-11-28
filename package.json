@@ -4,13 +4,13 @@
   "description": "Convert the data in Excel into SQL for easier testing.",
   "version": "1.1.1",
   "publisher": "hellolio",
-  "homepage": "https://github.com/vscode-extensions-by-lio/excel-to-sql",
+  "homepage": "https://github.com/hellolio/vscode-extensions-excel-to-sql",
   "bugs": {
-    "url": "https://github.com/vscode-extensions-by-lio/excel-to-sql/issues"
+    "url": "https://github.com/hellolio/vscode-extensions-excel-to-sql/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/vscode-extensions-by-lio/excel-to-sql"
+    "url": "https://github.com/hellolio/vscode-extensions-excel-to-sql"
   },
   "icon": "icon.png",
   "license": "Apache-2.0",

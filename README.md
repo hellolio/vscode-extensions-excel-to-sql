@@ -146,3 +146,28 @@ npm install
 npm run compile
 vsce package
 ```
+
+Requires Node.js 22+. Press `F5` in VS Code to launch the extension host for debugging.
+
+## Publishing
+
+发布走 GitHub Actions 的 Trusted Publishing（OIDC），无需 PAT。
+
+1. 更新 `package.json` 的 `version`
+2. 提交并推送 tag：
+
+```bash
+git tag v1.1.2
+git push origin v1.1.2
+```
+
+也可以在 Actions 页面手动触发 `Publish Extension` 工作流，勾选 pre-release 可发预发布版。
+
+首次配置需在 Marketplace 发布者管理页创建 Trusted Publishing 策略，填写：
+
+| 字段 | 值 |
+|---|---|
+| Repository owner | `hellolio` |
+| Repository | `vscode-extensions-excel-to-sql` |
+| Workflow | `publish.yml` |
+| Environment | 留空 |
